@@ -1,0 +1,15 @@
+{
+    // 配置 Python 解释器使用 uv 的虚拟环境
+    // 虚拟环境在 example 子目录
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    
+    // 启用 uv 作为包管理器
+    "python.terminal.activateEnvironment": true,
+    
+    // 自动激活虚拟环境
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    
+    // 使用 uv 作为包管理器（如果安装了 Python 扩展的 uv 支持）
+    "python.packageManager": "uv"
+}
+
